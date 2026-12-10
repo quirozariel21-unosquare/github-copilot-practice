@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "scripts": {
     "start": "tsx src/api/server.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:api": "vitest run --config api-tests/vitest.config.ts"
   },
   "repository": {
     "type": "git",

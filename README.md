@@ -22,3 +22,19 @@ The server starts on port `3000` (override with the `PORT` environment variable)
 - `GET /api/admin` (requires `Authorization: Bearer <token>` with an admin role)
 
 See [docs/openapi.yaml](docs/openapi.yaml) for the full API contract.
+
+## API tests
+
+Start the API in one terminal:
+
+```bash
+npm start
+```
+
+Then run the HTTP API tests in another terminal:
+
+```bash
+npm run test:api
+```
+
+The tests use `http://localhost:3000` by default. Set `API_BASE_URL` to test a server at a different address.
